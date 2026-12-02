@@ -1,0 +1,11 @@
+{
+  "name": "india-trading-desk",
+  "displayName": "India Trading Desk",
+  "version": "1.0.0",
+  "description": "Intraday trading assistant for Indian markets: pre-market scan, gap-up and intraday setup hunting, trade checks with 1% risk sizing, Sensex and Nifty option chain analysis, and a trade journal. Signal-only - never places orders.",
+  "author": {
+    "name": "Vicky Chauhan"
+  },
+  "license": "MIT",
+  "keywords": ["india", "intraday", "sensex", "nifty", "options", "nse", "bse", "indmoney", "trading-journal"]
+}
